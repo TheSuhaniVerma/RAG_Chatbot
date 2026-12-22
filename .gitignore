@@ -1,36 +1,41 @@
-# ---- Python ----
+# Python
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
-*.pkl
-*.log
-*.db
-
-# ---- Environment ----
-.env
-venv/
-env/
-llm_env/
-*/venv/
-*/env/
-
-# ---- IDEs ----
-.vscode/
-.idea/
-.DS_Store
-
-# ---- Streamlit Cache ----
-.streamlit/
-cache/
-__pycache__/
-
-# ---- Build ----
+*$py.class
+*.so
 *.egg-info/
 dist/
 build/
+.pytest_cache/
+.ruff_cache/
 
-# ---- Temporary ----
-temp_files/
+# Virtual environments
+.venv/
+venv/
+env/
+llm_env/
+
+# Environment & secrets
+.env
+.env.local
+
+# Local runtime artifacts
 vectorstore_data/
+temp_files/
+*.pkl
+*.log
+*.db
+*.sqlite3
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit local cache
+.streamlit/
+cache/
+
+# Archives
 *.zip

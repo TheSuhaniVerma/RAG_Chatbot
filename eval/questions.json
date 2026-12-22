@@ -1,0 +1,110 @@
+[
+  {
+    "id": "q01",
+    "question": "Which embedding model does DocuMind use through Ollama?",
+    "expected_source": "documind_architecture.md",
+    "expected_keywords": ["nomic-embed-text"]
+  },
+  {
+    "id": "q02",
+    "question": "What does reference error code DM-309 mean?",
+    "expected_source": "documind_architecture.md",
+    "expected_keywords": ["zero extractable text"]
+  },
+  {
+    "id": "q03",
+    "question": "What is the default temperature and random seed used for reproducible generation?",
+    "expected_source": "documind_architecture.md",
+    "expected_keywords": ["0.0", "42"]
+  },
+  {
+    "id": "q04",
+    "question": "What smoothing constant is used in DocuMind's Reciprocal Rank Fusion formula?",
+    "expected_source": "documind_architecture.md",
+    "expected_keywords": ["60"]
+  },
+  {
+    "id": "q05",
+    "question": "How does docker-compose.yml let the container reach Ollama on Linux hosts?",
+    "expected_source": "documind_architecture.md",
+    "expected_keywords": ["host.docker.internal", "host-gateway"]
+  },
+  {
+    "id": "q06",
+    "question": "Which healthcheck endpoint and user does the DocuMind Docker container use?",
+    "expected_source": "documind_architecture.md",
+    "expected_keywords": ["_stcore/health", "appuser"]
+  },
+  {
+    "id": "q07",
+    "question": "What does error code DM-204 tell the user to run?",
+    "expected_source": "documind_architecture.md",
+    "expected_keywords": ["ollama pull"]
+  },
+  {
+    "id": "q08",
+    "question": "How does DocuMind get chunk vectors for its 2D PCA plot without re-embedding?",
+    "expected_source": "documind_architecture.md",
+    "expected_keywords": ["reconstruct"]
+  },
+  {
+    "id": "q09",
+    "question": "What triggers an automatic rebuild of the FAISS index?",
+    "expected_source": "documind_architecture.md",
+    "expected_keywords": ["chunk_size", "embed_model"]
+  },
+  {
+    "id": "q10",
+    "question": "Which file tracks SHA-256 digests for incremental ingestion?",
+    "expected_source": "documind_architecture.md",
+    "expected_keywords": ["manifest.json"]
+  },
+  {
+    "id": "q11",
+    "question": "Who popularized Retrieval-Augmented Generation and in what year?",
+    "expected_source": "rag_field_guide.md",
+    "expected_keywords": ["Lewis", "2020"]
+  },
+  {
+    "id": "q12",
+    "question": "What chunk size range and overlap percentage are recommended as a balanced default?",
+    "expected_source": "rag_field_guide.md",
+    "expected_keywords": ["600", "1000"]
+  },
+  {
+    "id": "q13",
+    "question": "Why does BM25 complement dense vector embeddings?",
+    "expected_source": "rag_field_guide.md",
+    "expected_keywords": ["exact", "identifiers"]
+  },
+  {
+    "id": "q14",
+    "question": "In Mean Reciprocal Rank (MRR), what score does a relevant chunk at rank 2 receive?",
+    "expected_source": "rag_field_guide.md",
+    "expected_keywords": ["0.5"]
+  },
+  {
+    "id": "q15",
+    "question": "What recursive separator list keeps paragraphs and sentences intact during chunking?",
+    "expected_source": "rag_field_guide.md",
+    "expected_keywords": ["\\n\\n"]
+  },
+  {
+    "id": "q16",
+    "question": "What are the three practices recommended to reduce hallucinations in small local LLMs?",
+    "expected_source": "rag_field_guide.md",
+    "expected_keywords": ["formatting", "contradictory", "citations"]
+  },
+  {
+    "id": "q17",
+    "question": "What problem occurs when chunks are too large (1500 to 2500 characters)?",
+    "expected_source": "rag_field_guide.md",
+    "expected_keywords": ["dilute", "tokens"]
+  },
+  {
+    "id": "q18",
+    "question": "What are the privacy and cost benefits of running local LLM inference?",
+    "expected_source": "rag_field_guide.md",
+    "expected_keywords": ["billing", "offline"]
+  }
+]

@@ -1,0 +1,764 @@
+{
+  "generated_at": "2026-12-19T15:45:32+00:00",
+  "embed_model": "nomic-embed-text",
+  "llm_model": "llama3.2",
+  "seed": 42,
+  "top_k": 3,
+  "corpus": [
+    "documind_architecture.md",
+    "rag_field_guide.md"
+  ],
+  "num_questions": 18,
+  "runs": [
+    {
+      "label": "Dense | chunk=400/60",
+      "mode": "dense",
+      "chunk_size": 400,
+      "chunk_overlap": 60,
+      "chunk_count": 31,
+      "top_k": 3,
+      "num_questions": 18,
+      "source_hit_at_k": 1.0,
+      "exact_hit_at_k": 0.8889,
+      "mrr_source": 1.0,
+      "mrr_exact": 0.7963,
+      "avg_retrieval_ms": 32.96,
+      "p95_retrieval_ms": 38.16,
+      "per_question": [
+        {
+          "id": "q01",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 37.33
+        },
+        {
+          "id": "q02",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 36.25
+        },
+        {
+          "id": "q03",
+          "source_rank": 1,
+          "exact_rank": 3,
+          "retrieval_ms": 36.36
+        },
+        {
+          "id": "q04",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 33.53
+        },
+        {
+          "id": "q05",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 36.08
+        },
+        {
+          "id": "q06",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 32.85
+        },
+        {
+          "id": "q07",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 30.62
+        },
+        {
+          "id": "q08",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 32.43
+        },
+        {
+          "id": "q09",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 33.21
+        },
+        {
+          "id": "q10",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 31.92
+        },
+        {
+          "id": "q11",
+          "source_rank": 1,
+          "exact_rank": 2,
+          "retrieval_ms": 30.31
+        },
+        {
+          "id": "q12",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 28.63
+        },
+        {
+          "id": "q13",
+          "source_rank": 1,
+          "exact_rank": null,
+          "retrieval_ms": 31.74
+        },
+        {
+          "id": "q14",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 32.4
+        },
+        {
+          "id": "q15",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 32.08
+        },
+        {
+          "id": "q16",
+          "source_rank": 1,
+          "exact_rank": null,
+          "retrieval_ms": 30.23
+        },
+        {
+          "id": "q17",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 38.16
+        },
+        {
+          "id": "q18",
+          "source_rank": 1,
+          "exact_rank": 2,
+          "retrieval_ms": 29.14
+        }
+      ]
+    },
+    {
+      "label": "Hybrid | chunk=400/60",
+      "mode": "hybrid",
+      "chunk_size": 400,
+      "chunk_overlap": 60,
+      "chunk_count": 31,
+      "top_k": 3,
+      "num_questions": 18,
+      "source_hit_at_k": 1.0,
+      "exact_hit_at_k": 0.9444,
+      "mrr_source": 1.0,
+      "mrr_exact": 0.8519,
+      "avg_retrieval_ms": 31.93,
+      "p95_retrieval_ms": 35.83,
+      "per_question": [
+        {
+          "id": "q01",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 35.33
+        },
+        {
+          "id": "q02",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 35.83
+        },
+        {
+          "id": "q03",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 31.78
+        },
+        {
+          "id": "q04",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 31.68
+        },
+        {
+          "id": "q05",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 30.06
+        },
+        {
+          "id": "q06",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 30.05
+        },
+        {
+          "id": "q07",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 30.24
+        },
+        {
+          "id": "q08",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 32.94
+        },
+        {
+          "id": "q09",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 27.48
+        },
+        {
+          "id": "q10",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 31.26
+        },
+        {
+          "id": "q11",
+          "source_rank": 1,
+          "exact_rank": 2,
+          "retrieval_ms": 30.26
+        },
+        {
+          "id": "q12",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 32.27
+        },
+        {
+          "id": "q13",
+          "source_rank": 1,
+          "exact_rank": 3,
+          "retrieval_ms": 29.38
+        },
+        {
+          "id": "q14",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 31.86
+        },
+        {
+          "id": "q15",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 32.58
+        },
+        {
+          "id": "q16",
+          "source_rank": 1,
+          "exact_rank": null,
+          "retrieval_ms": 33.85
+        },
+        {
+          "id": "q17",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 33.57
+        },
+        {
+          "id": "q18",
+          "source_rank": 1,
+          "exact_rank": 2,
+          "retrieval_ms": 34.27
+        }
+      ]
+    },
+    {
+      "label": "Dense | chunk=800/120",
+      "mode": "dense",
+      "chunk_size": 800,
+      "chunk_overlap": 120,
+      "chunk_count": 12,
+      "top_k": 3,
+      "num_questions": 18,
+      "source_hit_at_k": 1.0,
+      "exact_hit_at_k": 0.9444,
+      "mrr_source": 1.0,
+      "mrr_exact": 0.9444,
+      "avg_retrieval_ms": 33.22,
+      "p95_retrieval_ms": 54.87,
+      "per_question": [
+        {
+          "id": "q01",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 35.05
+        },
+        {
+          "id": "q02",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 37.91
+        },
+        {
+          "id": "q03",
+          "source_rank": 1,
+          "exact_rank": null,
+          "retrieval_ms": 33.42
+        },
+        {
+          "id": "q04",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 54.87
+        },
+        {
+          "id": "q05",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 32.2
+        },
+        {
+          "id": "q06",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 37.33
+        },
+        {
+          "id": "q07",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 28.32
+        },
+        {
+          "id": "q08",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 34.2
+        },
+        {
+          "id": "q09",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 30.57
+        },
+        {
+          "id": "q10",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 36.63
+        },
+        {
+          "id": "q11",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 27.52
+        },
+        {
+          "id": "q12",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 28.18
+        },
+        {
+          "id": "q13",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 28.87
+        },
+        {
+          "id": "q14",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 30.62
+        },
+        {
+          "id": "q15",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 28.23
+        },
+        {
+          "id": "q16",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 30.87
+        },
+        {
+          "id": "q17",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 30.51
+        },
+        {
+          "id": "q18",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 32.62
+        }
+      ]
+    },
+    {
+      "label": "Hybrid | chunk=800/120",
+      "mode": "hybrid",
+      "chunk_size": 800,
+      "chunk_overlap": 120,
+      "chunk_count": 12,
+      "top_k": 3,
+      "num_questions": 18,
+      "source_hit_at_k": 1.0,
+      "exact_hit_at_k": 1.0,
+      "mrr_source": 0.9722,
+      "mrr_exact": 0.9074,
+      "avg_retrieval_ms": 35.45,
+      "p95_retrieval_ms": 44.31,
+      "per_question": [
+        {
+          "id": "q01",
+          "source_rank": 1,
+          "exact_rank": 2,
+          "retrieval_ms": 33.59
+        },
+        {
+          "id": "q02",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 31.48
+        },
+        {
+          "id": "q03",
+          "source_rank": 1,
+          "exact_rank": 3,
+          "retrieval_ms": 35.15
+        },
+        {
+          "id": "q04",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 34.96
+        },
+        {
+          "id": "q05",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 31.94
+        },
+        {
+          "id": "q06",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 35.62
+        },
+        {
+          "id": "q07",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 36.66
+        },
+        {
+          "id": "q08",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 36.99
+        },
+        {
+          "id": "q09",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 31.89
+        },
+        {
+          "id": "q10",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 34.28
+        },
+        {
+          "id": "q11",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 30.44
+        },
+        {
+          "id": "q12",
+          "source_rank": 2,
+          "exact_rank": 2,
+          "retrieval_ms": 36.29
+        },
+        {
+          "id": "q13",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 31.69
+        },
+        {
+          "id": "q14",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 43.18
+        },
+        {
+          "id": "q15",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 35.34
+        },
+        {
+          "id": "q16",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 39.98
+        },
+        {
+          "id": "q17",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 44.31
+        },
+        {
+          "id": "q18",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 34.34
+        }
+      ]
+    },
+    {
+      "label": "Dense | chunk=1400/200",
+      "mode": "dense",
+      "chunk_size": 1400,
+      "chunk_overlap": 200,
+      "chunk_count": 8,
+      "top_k": 3,
+      "num_questions": 18,
+      "source_hit_at_k": 1.0,
+      "exact_hit_at_k": 1.0,
+      "mrr_source": 0.9722,
+      "mrr_exact": 0.9444,
+      "avg_retrieval_ms": 28.46,
+      "p95_retrieval_ms": 43.49,
+      "per_question": [
+        {
+          "id": "q01",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 22.46
+        },
+        {
+          "id": "q02",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 20.13
+        },
+        {
+          "id": "q03",
+          "source_rank": 1,
+          "exact_rank": 2,
+          "retrieval_ms": 23.42
+        },
+        {
+          "id": "q04",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 24.28
+        },
+        {
+          "id": "q05",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 19.89
+        },
+        {
+          "id": "q06",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 28.77
+        },
+        {
+          "id": "q07",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 27.27
+        },
+        {
+          "id": "q08",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 30.06
+        },
+        {
+          "id": "q09",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 43.49
+        },
+        {
+          "id": "q10",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 34.17
+        },
+        {
+          "id": "q11",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 27.58
+        },
+        {
+          "id": "q12",
+          "source_rank": 2,
+          "exact_rank": 2,
+          "retrieval_ms": 30.62
+        },
+        {
+          "id": "q13",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 29.4
+        },
+        {
+          "id": "q14",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 30.98
+        },
+        {
+          "id": "q15",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 29.29
+        },
+        {
+          "id": "q16",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 33.81
+        },
+        {
+          "id": "q17",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 29.48
+        },
+        {
+          "id": "q18",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 27.11
+        }
+      ]
+    },
+    {
+      "label": "Hybrid | chunk=1400/200",
+      "mode": "hybrid",
+      "chunk_size": 1400,
+      "chunk_overlap": 200,
+      "chunk_count": 8,
+      "top_k": 3,
+      "num_questions": 18,
+      "source_hit_at_k": 1.0,
+      "exact_hit_at_k": 1.0,
+      "mrr_source": 0.9722,
+      "mrr_exact": 0.9722,
+      "avg_retrieval_ms": 34.57,
+      "p95_retrieval_ms": 45.4,
+      "per_question": [
+        {
+          "id": "q01",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 37.3
+        },
+        {
+          "id": "q02",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 34.72
+        },
+        {
+          "id": "q03",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 30.88
+        },
+        {
+          "id": "q04",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 31.42
+        },
+        {
+          "id": "q05",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 38.26
+        },
+        {
+          "id": "q06",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 40.18
+        },
+        {
+          "id": "q07",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 38.34
+        },
+        {
+          "id": "q08",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 33.27
+        },
+        {
+          "id": "q09",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 28.47
+        },
+        {
+          "id": "q10",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 33.39
+        },
+        {
+          "id": "q11",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 32.44
+        },
+        {
+          "id": "q12",
+          "source_rank": 2,
+          "exact_rank": 2,
+          "retrieval_ms": 29.04
+        },
+        {
+          "id": "q13",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 43.69
+        },
+        {
+          "id": "q14",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 36.74
+        },
+        {
+          "id": "q15",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 45.4
+        },
+        {
+          "id": "q16",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 30.5
+        },
+        {
+          "id": "q17",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 29.56
+        },
+        {
+          "id": "q18",
+          "source_rank": 1,
+          "exact_rank": 1,
+          "retrieval_ms": 28.74
+        }
+      ]
+    }
+  ]
+}
